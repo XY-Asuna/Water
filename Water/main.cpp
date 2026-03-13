@@ -76,7 +76,7 @@ static int RunApp()
 				simulationStep,
 				imageIndex);
 
-			const VkResult presentResult = vkContext.present(imageIndex, imageAvailableSemaphore);
+			const VkResult presentResult = vkContext.present(imageIndex, renderer.getRenderFinishedSemaphore());
 			if (presentResult == VK_ERROR_OUT_OF_DATE_KHR)
 			{
 				continue;
