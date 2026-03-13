@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Water/Water.vcxproj" Id="bc7011b2-47ab-42dd-823a-0e9538a39aa5" />
+</Solution>
